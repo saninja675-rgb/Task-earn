@@ -23,6 +23,9 @@ jobs:
           node-version: 22
       - run: npm install --legacy-peer-deps
       - run: npx vite build --base=/Task-earn/
+        env:
+          VITE_SUPABASE_URL: https://hgnnspdxbjrqukkhaboj.supabase.co
+          VITE_SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhnbm5zcGR4YmpycXVra2hhYm9qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyNTYwOTcsImV4cCI6MjExMzgzMjA5N30.gtwzZg7eCe8MF0B5Q6S6dqBWCuhwEhE6tpgKq2EQ_Vc
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
