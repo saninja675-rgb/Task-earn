@@ -1,8 +1,8 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 export default function App() {
-  return <div></div>;
+  return (
+    <main style={{ padding: 24, fontFamily: 'sans-serif' }}>
+      <h1>Task Earn</h1>
+      <p>Website live hai ✅</p>
+    </main>
+  );
 }
